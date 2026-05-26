@@ -1,26 +1,73 @@
 @import "tailwindcss";
 
+@theme {
+  /* Dynamic fonts linked to Google Fonts variables configured in Layout */
+  --font-sans: var(--font-plus-jakarta), Arial, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, serif;
+  
+  /* Core Brand Styling Color Override (Rich Burgundy/Mahogany) */
+  --color-primary: #4A1521;
+  --color-accent: #EAE2DC;
+  
+  /* Add custom xs breakpoint (so max-xs is automatically generated) */
+  --breakpoint-xs: 480px;
+  
+  /* Background gradients animations keyframes mappings */
+  --animate-gradientAnimation: gradientAnimation 15s ease infinite;
+  --animate-shimmerAnimation: shimmerAnimation 2s infinite linear forwards;
+}
+
+@keyframes gradientAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes shimmerAnimation {
+  0% { background-position: -1000px 0; }
+  100% { background-position: 1000px 0; }
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #F5EFEB; /* A premium sand background */
+  --foreground: #1E1B18; /* Elegant soft dark text */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+}
+
+/* Custom Scrollbars for swatches and left panels */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 2px;
+}
+
+/* Fix Swiper styles to override standard library defaults in high-contrast layouts */
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 1.2rem !important;
+  font-weight: 900 !important;
 }

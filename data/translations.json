@@ -1,0 +1,128 @@
+{
+  "fr": {
+    "nav": {
+      "collections": "Collections",
+      "vto": "Essai Virtuel",
+      "about": "À propos",
+      "stores": "Magasins"
+    },
+    "hero": {
+      "title": "MSDI Product Algérie",
+      "subtitle": "La beauté qui dure, la qualité qui inspire.",
+      "products": "Vernis – Dissolvants",
+      "discoverBtn": "Découvrir nos produits",
+      "addBtn": "Ajouter au panier",
+      "tabs": { "Nude": "Nude", "One Touch": "One Touch", "Dissolvants": "Dissolvants" }
+    },
+    "picker": {
+      "title": "Notre Collection",
+      "subtitle": "Explorez nos familles de couleurs, chacune racontant sa propre histoire",
+      "addBtn": "Ajouter au panier",
+      "collection": "Collection"
+    },
+    "vto": {
+      "title": "Essai Virtuel",
+      "subtitle": "Découvrez le rendu de cette teinte sur vos ongles",
+      "comingSoon": "Aperçu bientôt disponible pour",
+      "addBtn": "Ajouter au panier",
+      "f1_title": "Formule Longue Tenue",
+      "f1_desc": "Notre formule premium assure jusqu'à 14 jours de brillance sans éclat.",
+      "f2_title": "Vegan & Cruelty-Free",
+      "f2_desc": "Formulé sans produits chimiques nocifs, certifié vegan et non testé sur les animaux.",
+      "f3_title": "Séchage Rapide",
+      "f3_desc": "La formule avancée sèche en seulement 60 secondes.",
+      "f4_title": "Pinceau Professionnel",
+      "f4_desc": "Le pinceau large et courbé assure une application parfaite en un seul passage."
+    },
+    "about": {
+      "watermark": "Innovation & Passion",
+      "tagline": "Qui sommes-nous ?",
+      "title1": "L'Excellence",
+      "title2": "Made in Algeria",
+      "lead": "MSDI Product Algérie est plus qu'une marque, c'est une promesse. Spécialisée dans la production et la distribution de cosmétiques, notre ambition est claire : offrir des produits de haute qualité, accessibles et parfaitement adaptés aux besoins des femmes modernes.",
+      "t1_title": "Les débuts",
+      "t1_desc": "Importation et distribution exclusive de produits de maquillage de renommée internationale.",
+      "t2_title": "Une nouvelle ère",
+      "t2_desc": "Création de notre propre usine de production en Algérie, un pôle d'innovation technologique.",
+      "t3_title": "Expansion",
+      "t3_desc": "Lancement officiel de la production locale et déploiement du réseau de distribution à grande échelle.",
+      "visionTitle": "Notre Vision",
+      "visionDesc": "\"Nous croyons que la beauté doit être synonyme de confiance et de plaisir. Notre objectif est de bâtir une marque algérienne forte, reconnue à l'international, qui allie élégance, authenticité et performance.\""
+    },
+    "collections": {
+      "title": "Nos Produits",
+      "subtitle": "L'excellence à portée de main",
+      "btn": "Voir le catalogue",
+      "p1_title": "Vernis",
+      "p1_desc": "Tenue longue (jusqu'à 6 jours), brillance éclatante, couleurs fidèles.",
+      "p2_title": "Dissolvants",
+      "p2_sub": "Doux & Efficaces",
+      "p2_desc": "Formules enrichies, respectueuses de vos mains et de l'environnement.",
+      "alert": "Le catalogue complet sera bientôt disponible."
+    },
+    "values": {
+      "title": "Nos engagements",
+      "subtitle": "La beauté responsable et performante",
+      "v1_title": "Qualité certifiée",
+      "v1_desc": "Tests indépendants et conformité européenne",
+      "v2_title": "Innovation",
+      "v2_desc": "Suspension gel premium, pigments stables",
+      "v3_title": "Responsabilité",
+      "v3_desc": "Vegan, cruelty-free, 21-free",
+      "v4_title": "Accessibilité",
+      "v4_desc": "Prix compétitifs et performance garantie",
+      "detailsTitle": "Nos Engagements Qualité",
+      "l1": "95,6% de tenue intacte après 6 jours – tests certifiés",
+      "l2": "Technologie brevetée Hexanal : protection et résistance",
+      "l3": "Formule vegan & cruelty-free",
+      "l4": "21-free : sans ingrédients controversés",
+      "l5": "Conformité aux normes européennes (EC 1223/2009)"
+    },
+    "testimonials": {
+      "title": "Aimé dans le monde entier",
+      "subtitle": "Rejoignez plus d'un million de femmes qui font confiance à Isabella Collection",
+      "r1": "Isabella Collection a complètement transformé ma manucure. Les couleurs sont superbes et la formule dure des semaines. Ça vaut chaque centime !",
+      "r1_loc": "Paris, France",
+      "r2": "J'adore le fait qu'Isabella Collection soit vegan et cruelty-free. La qualité rivalise avec n'importe quel vernis de salon haut de gamme.",
+      "r2_loc": "New York, USA",
+      "r3": "La gamme de couleurs est incroyable ! J'ai 20 teintes différentes et je découvre toujours de nouveaux favoris.",
+      "r3_loc": "Milan, Italie",
+      "rating": "Note Moyenne",
+      "reviews": "Avis",
+      "customers": "Clientes",
+      "recommend": "Le recommanderaient"
+    },
+    "store": {
+      "title": "Trouvez notre magasin",
+      "subtitle": "Visitez notre boutique phare à Tizi Ouzou"
+    },
+    "footer": {
+      "ctaText": "Vous souhaitez découvrir nos produits ou devenir partenaire ? Contactez-nous dès aujourd'hui !",
+      "ctaBtn": "Contactez-nous",
+      "brandDesc": "La beauté qui dure, la qualité qui inspire.",
+      "address": "Adresse : Zone Industrielle, Alger, Algérie",
+      "phone": "Tél : 0561 90 56 89 / 0770 51 11 12",
+      "location": "Voir sur la carte",
+      "shop": "Boutique",
+      "support": "Support",
+      "rights": "© 2025 Isabella Collection. Tous droits réservés.",
+      "links": {
+        "all_shades": "Toutes les Teintes",
+        "new": "Nouveautés",
+        "best": "Meilleures Ventes",
+        "gift": "Coffrets Cadeaux",
+        "contact": "Contactez-nous",
+        "shipping": "Livraison",
+        "returns": "Retours",
+        "faq": "FAQ"
+      }
+    },
+    "basket": {
+      "title": "Votre Panier",
+      "total": "Total des articles",
+      "empty": "Votre panier est vide.",
+      "order": "Commander sur WhatsApp",
+      "close": "Fermer"
+    }
+  }
+}
